@@ -39,6 +39,47 @@
       color: #4b5563;
       font-size: 0.95rem;
     }
+        .legal-guide {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 640px) {
+      .legal-guide {
+        grid-template-columns: 1fr;
+      }
+    }
+    .box-yes {
+      background-color: #f0fdf4;
+      border-left: 4px solid #16a34a;
+      padding: 16px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+    .box-yes h2 {
+      font-size: 1rem;
+      color: #15803d;
+      margin-bottom: 8px;
+    }
+    .box-no {
+      background-color: #fef2f2;
+      border-left: 4px solid #dc2626;
+      padding: 16px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+    .box-no h2 {
+      font-size: 1rem;
+      color: #b91c1c;
+      margin-bottom: 8px;
+    }
+    .legal-guide ul {
+      padding-left: 18px;
+    }
+    .legal-guide li {
+      margin-bottom: 8px;
+    }
     .notice {
       background-color: #f8fafc;
       border-left: 4px solid #2563eb;
@@ -64,6 +105,24 @@
 <body>
 
   <div class="container">
+        <section class="legal-guide">
+      <div class="box-yes">
+        <h2>Šta SE PRIJAVLJUJE (službena dužnost):</h2>
+        <ul>
+          <li><strong>Pretnje nasiljem (čl. 138. KZ):</strong> Pozivi na ubistvo, prebijanje, linč, lomaču, upotrebu oružja ili alata i druge direktne pretnje napadom na život i telo.</li>
+          <li><strong>Govor mržnje i diskriminacija (čl. 317. i 387. KZ):</strong> Pozivi na proterivanje, progon ili širenje mržnje i nasilja po osnovu nacionalnosti, vere, rase, etničkog porekla, pola ili seksualne orijentacije.</li>
+          <li><strong>Proganjanje (čl. 138a KZ):</strong> Uporno i ponavljano praćenje, slanje poruka i uznemiravanje protiv volje osobe koje ugrožava njenu sigurnost.</li>
+        </ul>
+      </div>
+
+      <div class="box-no">
+        <h2>Šta SE NE PRIJAVLJUJE ovde:</h2>
+        <ul>
+          <li><strong>Obične uvrede i psovke (čl. 170. i 177. KZ):</strong> Pogrdni nazivi, psovke i ismevanje bez pretnje nasiljem ili poziva na mržnju (gone se isključivo po privatnoj tužbi oštećenog).</li>
+          <li><strong>Oštra javna ili politička kritika:</strong> Negativni komentari o radu, stavovima ili odlukama javnih funkcionera koji ne prelaze u pretnje ili govor mržnje.</li>
+        </ul>
+      </div>
+    </section>
     <header>
       <h1>Prijava govora mržnje i pretnji</h1>
       <p class="subtitle">Prikupljanje digitalnih dokaza radi podnošenja krivičnih prijava nadležnom tužilaštvu.</p>
